@@ -1,6 +1,6 @@
 # Alpesh Parmar - Resume
 
-Online resume of **Alpesh Parmar**, Senior WordPress & Frontend Developer based in Ahmedabad, India.
+Online resume of **Alpesh Parmar**, Senior WordPress Frontend Developer based in Ahmedabad, India.
 
 - **Live:** https://alpeshp22.github.io/my-resume/
 - **PDF:** [Alpesh_Parmar_Resume.pdf](Alpesh_Parmar_Resume.pdf)
@@ -9,7 +9,7 @@ Online resume of **Alpesh Parmar**, Senior WordPress & Frontend Developer based 
 
 8+ years building websites and app interfaces. Recent work focuses on custom WordPress themes, Elementor,
 Bricks Builder and ACF, built from Figma designs. Daily workflow includes AI tools such as Claude, ChatGPT,
-Cursor and Antigravity.
+Antigravity and Cursor.
 
 ## Files
 
@@ -36,4 +36,4 @@ Cursor and Antigravity.
 ## Contact
 
 - Email: alpeshparmar2204@gmail.com
-- LinkedIn: https://www.linkedin.com/in/alpesh-parmar-3571a7160
+- LinkedIn: https://www.linkedin.com/in/alpesh-parmar-dev
